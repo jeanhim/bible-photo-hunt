@@ -28,28 +28,36 @@ export const TAXONOMY = {
   },
   character: {
     noah: { id: 'noah', zh: '挪亞', en: 'Noah' },
+    moses: { id: 'moses', zh: '摩西', en: 'Moses' },
+    israelites: { id: 'israelites', zh: '以色列民', en: 'Israelites' },
     david: { id: 'david', zh: '大衛', en: 'David' },
     goliath: { id: 'goliath', zh: '歌利亞', en: 'Goliath' },
+    daniel: { id: 'daniel', zh: '但以理', en: 'Daniel' },
+    angel: { id: 'angel', zh: '天使', en: 'Angel' },
+    'king-darius': { id: 'king-darius', zh: '大利烏王', en: 'King Darius' },
     jesus: { id: 'jesus', zh: '耶穌', en: 'Jesus' },
     boy: { id: 'boy', zh: '獻餅男童', en: 'Boy with Loaves' },
-    moses: { id: 'moses', zh: '摩西', en: 'Moses' },
-    daniel: { id: 'daniel', zh: '但以理', en: 'Daniel' },
     paul: { id: 'paul', zh: '保羅', en: 'Paul' },
+    silas: { id: 'silas', zh: '西拉', en: 'Silas' },
+    'philippian-jailer': { id: 'philippian-jailer', zh: '腓立比禁卒', en: 'Philippian Jailer' },
   },
   place: {
     'mt-ararat': { id: 'mt-ararat', zh: '亞拉臘山', en: 'Mount Ararat' },
+    'red-sea': { id: 'red-sea', zh: '紅海', en: 'Red Sea' },
     'valley-of-elah': { id: 'valley-of-elah', zh: '以拉谷', en: 'Valley of Elah' },
+    babylon: { id: 'babylon', zh: '巴比倫', en: 'Babylon' },
     'sea-of-galilee': { id: 'sea-of-galilee', zh: '加利利海', en: 'Sea of Galilee' },
+    philippi: { id: 'philippi', zh: '腓立比', en: 'Philippi' },
     jerusalem: { id: 'jerusalem', zh: '耶路撒冷', en: 'Jerusalem' },
     bethlehem: { id: 'bethlehem', zh: '伯利恆', en: 'Bethlehem' },
     'mt-sinai': { id: 'mt-sinai', zh: '西奈山', en: 'Mount Sinai' },
   },
   era: {
     patriarchs: { id: 'patriarchs', zh: '創世與族長時期', en: 'Creation & Patriarchs' },
-    kingdom: { id: 'kingdom', zh: '王國時期', en: 'Kingdom Era' },
-    gospels: { id: 'gospels', zh: '福音書時期', en: 'Life of Jesus' },
     exodus: { id: 'exodus', zh: '出埃及與曠野時期', en: 'Exodus & Wilderness' },
+    kingdom: { id: 'kingdom', zh: '王國時期', en: 'Kingdom Era' },
     exile: { id: 'exile', zh: '被擄與歸回時期', en: 'Exile & Return' },
+    gospels: { id: 'gospels', zh: '福音書時期', en: 'Life of Jesus' },
     'early-church': { id: 'early-church', zh: '早期教會時期', en: 'Early Church' },
   },
 };
@@ -64,8 +72,9 @@ export function getTag(dimension, id) {
 
 export function getUsedTagsForDimension(scenes, dimension) {
   const seen = new Map();
+  const field = dimension === 'character' ? 'characters' : dimension;
   for (const scene of scenes) {
-    const val = scene.categories[dimension];
+    const val = scene.categories?.[field] ?? scene.categories?.[dimension];
     const ids = Array.isArray(val) ? val : val ? [val] : [];
     for (const id of ids) {
       if (!seen.has(id)) {
