@@ -1,17 +1,23 @@
 import noahsArk from './noahs-ark.js';
+import crossingRedSea from './crossing-red-sea.js';
 import davidAndGoliath from './david-and-goliath.js';
+import danielLionsDen from './daniel-lions-den.js';
 import feeding5000 from './feeding-5000.js';
+import paulSilasPrison from './paul-silas-prison.js';
 
 /**
- * Central scene registry.
+ * Central scene registry (ordered chronologically across Biblical Eras).
  * To add a new scene:
  * 1. Create `js/data/scenes/<scene-id>.js` (you can generate it via `editor.html`).
  * 2. Import it above and append it to the `SCENES` array below.
  */
 export const SCENES = [
   noahsArk,
+  crossingRedSea,
   davidAndGoliath,
+  danielLionsDen,
   feeding5000,
+  paulSilasPrison,
 ];
 
 export function getSceneById(id) {
