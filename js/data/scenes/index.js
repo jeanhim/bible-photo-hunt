@@ -1,6 +1,8 @@
 import noahsArk from './noahs-ark.js';
 import crossingRedSea from './crossing-red-sea.js';
+import fallOfJericho from './fall-of-jericho.js';
 import davidAndGoliath from './david-and-goliath.js';
+import jonahGreatFish from './jonah-great-fish.js';
 import danielLionsDen from './daniel-lions-den.js';
 import feeding5000 from './feeding-5000.js';
 import paulSilasPrison from './paul-silas-prison.js';
@@ -14,7 +16,9 @@ import paulSilasPrison from './paul-silas-prison.js';
 export const SCENES = [
   noahsArk,
   crossingRedSea,
+  fallOfJericho,
   davidAndGoliath,
+  jonahGreatFish,
   danielLionsDen,
   feeding5000,
   paulSilasPrison,
