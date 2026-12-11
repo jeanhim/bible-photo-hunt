@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>聖經找錯處 | Bible Photo Hunt — 中英對照聖經插畫對照遊戲</title>
+  <meta
+    name="description"
+    content="中英對照聖經找錯處互動網頁：左圖找出聖經細節錯誤、右圖呈現經文正解，支援經卷、聖經人物、地方與時期四大分類，完成場景立即解鎖中英對照經文與背景解說。"
+  />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/layout.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#gallery" class="brand-link" id="brand-home-link">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            <circle cx="12" cy="10" r="2.5"></circle>
+          </svg>
+        </span>
+        <span class="brand-titles">
+          <span class="brand-zh">聖經找錯處</span>
+          <span class="brand-en">Bible Photo Hunt</span>
+        </span>
+      </a>
+
+      <nav class="header-actions" aria-label="頂部導覽 Top Navigation">
+        <span class="stat-pill" id="header-cleared-badge">通關 0/3</span>
+        <button id="sound-toggle-btn" class="btn btn-sm" type="button" aria-pressed="true">🔊 音效 Sound</button>
+        <a href="editor.html" class="btn btn-sm" id="nav-editor-link">🛠 新增場景 Editor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container" id="app-root"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>聖經找錯處 Bible Photo Hunt · 左圖為錯誤內容 Left = Wrong · 右圖為聖經正解 Right = Accurate</span>
+      <span>支援經卷、人物、地方、時期分類與持續擴充 · Scalable Data-Driven Architecture</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

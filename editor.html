@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>新增場景標註工具 | Scene Hotspot Editor — 聖經找錯處</title>
+  <meta
+    name="description"
+    content="視覺化聖經找錯處場景標註與設定檔匯出工具：上傳左右圖、點擊畫圈並填寫中英對照經文，一鍵產生場景資料檔。"
+  />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/layout.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html#gallery" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">🛠</span>
+        <span class="brand-titles">
+          <span class="brand-zh">場景座標標註工具</span>
+          <span class="brand-en">Bible Photo Hunt — Scene Editor</span>
+        </span>
+      </a>
+      <nav class="header-actions">
+        <a href="index.html#gallery" class="btn btn-sm" id="editor-back-app">← 返回主頁 Back to App</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container" id="editor-root"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>將匯出的 `.js` 放入 `js/data/scenes/` 並於 `index.html` / `js/data/scenes/index.js` 註冊即可擴充新場景</span>
+      <span>Drop exported `.js` into `js/data/scenes/` &amp; register in `scenes/index.js`</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/ui/editor-app.js"></script>
+</body>
+</html>
