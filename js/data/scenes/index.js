@@ -4,6 +4,7 @@ import fallOfJericho from './fall-of-jericho.js';
 import davidAndGoliath from './david-and-goliath.js';
 import jonahGreatFish from './jonah-great-fish.js';
 import danielLionsDen from './daniel-lions-den.js';
+import birthOfJesus from './birth-of-jesus.js';
 import feeding5000 from './feeding-5000.js';
 import paulSilasPrison from './paul-silas-prison.js';
 
@@ -20,6 +21,7 @@ export const SCENES = [
   davidAndGoliath,
   jonahGreatFish,
   danielLionsDen,
+  birthOfJesus,
   feeding5000,
   paulSilasPrison,
 ];
