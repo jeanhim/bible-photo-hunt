@@ -45,6 +45,7 @@ export const TAXONOMY = {
     mary: { id: 'mary', zh: '馬利亞', en: 'Mary' },
     joseph: { id: 'joseph', zh: '約瑟', en: 'Joseph' },
     shepherds: { id: 'shepherds', zh: '牧羊人', en: 'Shepherds' },
+    disciples: { id: 'disciples', zh: '門徒', en: 'Disciples' },
     boy: { id: 'boy', zh: '獻餅男童', en: 'Boy with Loaves' },
     paul: { id: 'paul', zh: '保羅', en: 'Paul' },
     silas: { id: 'silas', zh: '西拉', en: 'Silas' },

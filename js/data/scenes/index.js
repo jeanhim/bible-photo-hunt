@@ -1,4 +1,5 @@
 import noahsArk from './noahs-ark.js';
+import burningBush from './burning-bush.js';
 import crossingRedSea from './crossing-red-sea.js';
 import fallOfJericho from './fall-of-jericho.js';
 import davidAndGoliath from './david-and-goliath.js';
@@ -6,6 +7,7 @@ import jonahGreatFish from './jonah-great-fish.js';
 import danielLionsDen from './daniel-lions-den.js';
 import birthOfJesus from './birth-of-jesus.js';
 import feeding5000 from './feeding-5000.js';
+import triumphalEntry from './triumphal-entry.js';
 import paulSilasPrison from './paul-silas-prison.js';
 
 /**
@@ -16,6 +18,7 @@ import paulSilasPrison from './paul-silas-prison.js';
  */
 export const SCENES = [
   noahsArk,
+  burningBush,
   crossingRedSea,
   fallOfJericho,
   davidAndGoliath,
@@ -23,6 +26,7 @@ export const SCENES = [
   danielLionsDen,
   birthOfJesus,
   feeding5000,
+  triumphalEntry,
   paulSilasPrison,
 ];
 
