@@ -7,10 +7,13 @@ import davidAndGoliath from './david-and-goliath.js';
 import elijahMountCarmel from './elijah-mount-carmel.js';
 import jonahGreatFish from './jonah-great-fish.js';
 import danielLionsDen from './daniel-lions-den.js';
+import queenEsther from './queen-esther.js';
 import birthOfJesus from './birth-of-jesus.js';
+import jesusCalmsStorm from './jesus-calms-storm.js';
 import feeding5000 from './feeding-5000.js';
 import zacchaeusSycamore from './zacchaeus-sycamore.js';
 import triumphalEntry from './triumphal-entry.js';
+import dayOfPentecost from './day-of-pentecost.js';
 import paulSilasPrison from './paul-silas-prison.js';
 
 /**
@@ -29,10 +32,13 @@ export const SCENES = [
   elijahMountCarmel,
   jonahGreatFish,
   danielLionsDen,
+  queenEsther,
   birthOfJesus,
+  jesusCalmsStorm,
   feeding5000,
   zacchaeusSycamore,
   triumphalEntry,
+  dayOfPentecost,
   paulSilasPrison,
 ];
 
