@@ -19,8 +19,8 @@ export default {
     era: 'gospels',
   },
   images: {
-    wrong: 'assets/scenes/birth-of-jesus/wrong.png',
-    right: 'assets/scenes/birth-of-jesus/right.png',
+    wrong: 'assets/scenes/birth-of-jesus/wrong.webp',
+    right: 'assets/scenes/birth-of-jesus/right.webp',
   },
   differences: [
     {

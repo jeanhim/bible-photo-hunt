@@ -19,8 +19,8 @@ export default {
     era: 'patriarchs',
   },
   images: {
-    wrong: 'assets/scenes/noahs-ark/wrong.png',
-    right: 'assets/scenes/noahs-ark/right.png',
+    wrong: 'assets/scenes/noahs-ark/wrong.webp',
+    right: 'assets/scenes/noahs-ark/right.webp',
   },
   differences: [
     {

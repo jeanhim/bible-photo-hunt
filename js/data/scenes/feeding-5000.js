@@ -19,8 +19,8 @@ export default {
     era: 'gospels',
   },
   images: {
-    wrong: 'assets/scenes/feeding-5000/wrong.png',
-    right: 'assets/scenes/feeding-5000/right.png',
+    wrong: 'assets/scenes/feeding-5000/wrong.webp',
+    right: 'assets/scenes/feeding-5000/right.webp',
   },
   differences: [
     {

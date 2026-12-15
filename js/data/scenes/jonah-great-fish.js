@@ -19,8 +19,8 @@ export default {
     era: 'kingdom',
   },
   images: {
-    wrong: 'assets/scenes/jonah-great-fish/wrong.png',
-    right: 'assets/scenes/jonah-great-fish/right.png',
+    wrong: 'assets/scenes/jonah-great-fish/wrong.webp',
+    right: 'assets/scenes/jonah-great-fish/right.webp',
   },
   differences: [
     {

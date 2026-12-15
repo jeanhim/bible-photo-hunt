@@ -19,8 +19,8 @@ export default {
     era: 'exile',
   },
   images: {
-    wrong: 'assets/scenes/daniel-lions-den/wrong.png',
-    right: 'assets/scenes/daniel-lions-den/right.png',
+    wrong: 'assets/scenes/daniel-lions-den/wrong.webp',
+    right: 'assets/scenes/daniel-lions-den/right.webp',
   },
   differences: [
     {

@@ -19,8 +19,8 @@ export default {
     era: 'early-church',
   },
   images: {
-    wrong: 'assets/scenes/paul-silas-prison/wrong.png',
-    right: 'assets/scenes/paul-silas-prison/right.png',
+    wrong: 'assets/scenes/paul-silas-prison/wrong.webp',
+    right: 'assets/scenes/paul-silas-prison/right.webp',
   },
   differences: [
     {

@@ -19,8 +19,8 @@ export default {
     era: 'exodus',
   },
   images: {
-    wrong: 'assets/scenes/crossing-red-sea/wrong.png',
-    right: 'assets/scenes/crossing-red-sea/right.png',
+    wrong: 'assets/scenes/crossing-red-sea/wrong.webp',
+    right: 'assets/scenes/crossing-red-sea/right.webp',
   },
   differences: [
     {

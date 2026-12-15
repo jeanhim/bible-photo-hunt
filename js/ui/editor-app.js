@@ -37,8 +37,8 @@ function makeBlankScene() {
       era: 'exodus',
     },
     images: {
-      wrong: 'assets/scenes/new-bible-scene/wrong.png',
-      right: 'assets/scenes/new-bible-scene/right.png',
+      wrong: 'assets/scenes/new-bible-scene/wrong.webp',
+      right: 'assets/scenes/new-bible-scene/right.webp',
     },
     differences: diffs,
     completionStudy: {
@@ -111,11 +111,11 @@ function mountEditor(root) {
 
           <div class="field-grid">
             <label class="field-label">
-              載入左圖（錯誤版 wrong.png）
+              載入左圖（錯誤版 wrong.webp）
               <input id="upload-wrong" type="file" accept="image/*" class="field-input" />
             </label>
             <label class="field-label">
-              載入右圖（正確版 right.png）
+              載入右圖（正確版 right.webp）
               <input id="upload-right" type="file" accept="image/*" class="field-input" />
             </label>
           </div>
@@ -385,8 +385,8 @@ function mountEditor(root) {
       ...draft,
       id: cleanId,
       images: {
-        wrong: `assets/scenes/${cleanId}/wrong.png`,
-        right: `assets/scenes/${cleanId}/right.png`,
+        wrong: `assets/scenes/${cleanId}/wrong.webp`,
+        right: `assets/scenes/${cleanId}/right.webp`,
       },
     };
     el.exportCode.value = `export default ${JSON.stringify(out, null, 2)};\n`;

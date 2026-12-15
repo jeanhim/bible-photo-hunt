@@ -19,8 +19,8 @@ export default {
     era: 'gospels',
   },
   images: {
-    wrong: 'assets/scenes/triumphal-entry/wrong.png',
-    right: 'assets/scenes/triumphal-entry/right.png',
+    wrong: 'assets/scenes/triumphal-entry/wrong.webp',
+    right: 'assets/scenes/triumphal-entry/right.webp',
   },
   differences: [
     {

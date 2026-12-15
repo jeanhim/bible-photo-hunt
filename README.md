@@ -22,6 +22,6 @@ python3 -m http.server 8080 --directory /home/antigravity/bible-photo-hunt
 
 ## 如何長期新增場景 / How to Add New Scenes
 
-1. **準備圖片**：將新場景的兩張 4:3 插畫放入 `assets/scenes/<scene-id>/wrong.png`（左圖錯誤版）與 `right.png`（右圖聖經正解）。
+1. **準備圖片**：將新場景的兩張 `1200×900` (4:3) WebP 插畫放入 `assets/scenes/<scene-id>/wrong.webp`（左圖錯誤版）與 `right.webp`（右圖聖經正解）。
 2. **視覺化標註**：開啟 `http://localhost:8080/editor.html`，上傳兩張圖片並於圖上點擊標註 8 處百分比座標，填寫中英標題、分類與完成後經文解說，點擊 **下載 `.js`**。
 3. **註冊場景**：將下載的檔案放入 `js/data/scenes/<scene-id>.js` 並在 `js/data/scenes/index.js` 加入 `import` 與陣列註冊（若有新人物／經卷／地點／時期，亦可先加入 `js/data/taxonomy.js`）。

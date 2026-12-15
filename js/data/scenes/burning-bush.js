@@ -19,8 +19,8 @@ export default {
     era: 'exodus',
   },
   images: {
-    wrong: 'assets/scenes/burning-bush/wrong.png',
-    right: 'assets/scenes/burning-bush/right.png',
+    wrong: 'assets/scenes/burning-bush/wrong.webp',
+    right: 'assets/scenes/burning-bush/right.webp',
   },
   differences: [
     {

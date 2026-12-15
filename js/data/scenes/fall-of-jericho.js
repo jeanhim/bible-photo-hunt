@@ -19,8 +19,8 @@ export default {
     era: 'exodus',
   },
   images: {
-    wrong: 'assets/scenes/fall-of-jericho/wrong.png',
-    right: 'assets/scenes/fall-of-jericho/right.png',
+    wrong: 'assets/scenes/fall-of-jericho/wrong.webp',
+    right: 'assets/scenes/fall-of-jericho/right.webp',
   },
   differences: [
     {

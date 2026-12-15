@@ -19,8 +19,8 @@ export default {
     era: 'kingdom',
   },
   images: {
-    wrong: 'assets/scenes/david-and-goliath/wrong.png',
-    right: 'assets/scenes/david-and-goliath/right.png',
+    wrong: 'assets/scenes/david-and-goliath/wrong.webp',
+    right: 'assets/scenes/david-and-goliath/right.webp',
   },
   differences: [
     {
