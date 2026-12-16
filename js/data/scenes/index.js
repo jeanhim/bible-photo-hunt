@@ -13,6 +13,7 @@ import jesusCalmsStorm from './jesus-calms-storm.js';
 import feeding5000 from './feeding-5000.js';
 import zacchaeusSycamore from './zacchaeus-sycamore.js';
 import triumphalEntry from './triumphal-entry.js';
+import ascensionOfJesus from './ascension-of-jesus.js';
 import dayOfPentecost from './day-of-pentecost.js';
 import paulSilasPrison from './paul-silas-prison.js';
 
@@ -38,6 +39,7 @@ export const SCENES = [
   feeding5000,
   zacchaeusSycamore,
   triumphalEntry,
+  ascensionOfJesus,
   dayOfPentecost,
   paulSilasPrison,
 ];

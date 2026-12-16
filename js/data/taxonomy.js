@@ -73,6 +73,7 @@ export const TAXONOMY = {
     'sea-of-galilee': { id: 'sea-of-galilee', zh: '加利利海', en: 'Sea of Galilee' },
     philippi: { id: 'philippi', zh: '腓立比', en: 'Philippi' },
     jerusalem: { id: 'jerusalem', zh: '耶路撒冷', en: 'Jerusalem' },
+    'mt-of-olives': { id: 'mt-of-olives', zh: '橄欖山', en: 'Mount of Olives' },
     bethlehem: { id: 'bethlehem', zh: '伯利恆', en: 'Bethlehem' },
     'mt-sinai': { id: 'mt-sinai', zh: '西奈山', en: 'Mount Sinai' },
   },
