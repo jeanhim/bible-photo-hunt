@@ -1,11 +1,16 @@
 import noahsArk from './noahs-ark.js';
+import abrahamStarsCovenant from './abraham-stars-covenant.js';
 import jacobsLadder from './jacobs-ladder.js';
+import josephColorfulCoat from './joseph-colorful-coat.js';
 import burningBush from './burning-bush.js';
 import crossingRedSea from './crossing-red-sea.js';
 import fallOfJericho from './fall-of-jericho.js';
+import gideon300 from './gideon-300.js';
 import davidAndGoliath from './david-and-goliath.js';
+import solomonBuildsTemple from './solomon-builds-temple.js';
 import elijahMountCarmel from './elijah-mount-carmel.js';
 import jonahGreatFish from './jonah-great-fish.js';
+import fieryFurnace from './fiery-furnace.js';
 import danielLionsDen from './daniel-lions-den.js';
 import queenEsther from './queen-esther.js';
 import birthOfJesus from './birth-of-jesus.js';
@@ -25,13 +30,18 @@ import paulSilasPrison from './paul-silas-prison.js';
  */
 export const SCENES = [
   noahsArk,
+  abrahamStarsCovenant,
   jacobsLadder,
+  josephColorfulCoat,
   burningBush,
   crossingRedSea,
   fallOfJericho,
+  gideon300,
   davidAndGoliath,
+  solomonBuildsTemple,
   elijahMountCarmel,
   jonahGreatFish,
+  fieryFurnace,
   danielLionsDen,
   queenEsther,
   birthOfJesus,
