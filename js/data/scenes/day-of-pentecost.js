@@ -76,10 +76,10 @@ export default {
     },
     {
       id: 'lightbulbs-flames',
-      x: 53,
-      y: 36,
-      rx: 24,
-      ry: 7.5,
+      x: 63.5,
+      y: 39,
+      rx: 34.5,
+      ry: 9,
       title: { zh: '門徒頭頂上方出現的記號', en: 'What Appeared Above Each Head' },
       wrong: {
         zh: '左圖眾門徒頭頂上方漂浮著一顆顆亮黃色的現代螺旋燈泡',
@@ -93,13 +93,13 @@ export default {
     },
     {
       id: 'headphoneslaptop-disciple',
-      x: 36,
-      y: 55,
-      rx: 11.5,
-      ry: 13,
+      x: 38.5,
+      y: 57,
+      rx: 12.5,
+      ry: 14,
       title: { zh: '左側藍袍門徒的裝扮與手中物件', en: 'Left Disciple’s Gear & Scroll' },
       wrong: {
-        zh: '左圖門徒頭戴大型藍色全罩式無線耳機，雙手抱著打開的銀色筆記型電腦',
+        zh: '左圖門徒頭戴大型藍色全罩式無線耳機，左手捧著打開的銀色筆記型電腦',
         en: 'Left puts blue headphones on the disciple holding an open silver laptop',
       },
       right: {
@@ -110,10 +110,10 @@ export default {
     },
     {
       id: 'microphone-peter',
-      x: 54,
-      y: 72,
-      rx: 6,
-      ry: 19,
+      x: 55.5,
+      y: 75,
+      rx: 6.5,
+      ry: 20.5,
       title: { zh: '中間彼得前方站立講道的器具', en: 'In Front of Peter Speaking' },
       wrong: {
         zh: '左圖彼得正前方立著一支高大黑色三腳架與銀色現代演唱麥克風',
@@ -144,10 +144,10 @@ export default {
     },
     {
       id: 'boombox-baskets',
-      x: 88,
+      x: 87,
       y: 84,
-      rx: 11.5,
-      ry: 11.5,
+      rx: 13,
+      ry: 13,
       title: { zh: '右下角木凳與地面擺放的物件', en: 'Objects at Bottom-Right Corner' },
       wrong: {
         zh: '左圖木凳上放著一台黑銀配色的現代雙卡手提音響收音機',

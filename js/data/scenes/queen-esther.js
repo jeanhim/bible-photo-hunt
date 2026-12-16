@@ -43,9 +43,9 @@ export default {
     {
       id: 'tv-tapestry',
       x: 83,
-      y: 20,
-      rx: 12.5,
-      ry: 14.5,
+      y: 29,
+      rx: 14.5,
+      ry: 28,
       title: { zh: '右上王座後方牆壁的裝飾', en: 'Wall Behind the Royal Throne' },
       wrong: {
         zh: '左圖牆面掛著一台顯示彩色統計圖表的黑色現代平面電視',
@@ -59,13 +59,13 @@ export default {
     },
     {
       id: 'police-guard',
-      x: 15,
-      y: 47,
-      rx: 7.5,
-      ry: 20,
+      x: 15.5,
+      y: 49,
+      rx: 8,
+      ry: 22.5,
       title: { zh: '左側把守宮殿的侍衛', en: 'Guard Standing by the Pillar' },
       wrong: {
-        zh: '左圖站著戴警察帽、穿藍背心並手持無線電對講機的現代警察',
+        zh: '左圖站著戴警察帽、穿藍色警察制服並手持無線電對講機的現代警察',
         en: 'Left shows a modern uniformed police officer with cap and walkie-talkie',
       },
       right: {
@@ -76,10 +76,10 @@ export default {
     },
     {
       id: 'raincoat-esther',
-      x: 35,
-      y: 54,
-      rx: 9.5,
-      ry: 25,
+      x: 34.5,
+      y: 57.5,
+      rx: 11.5,
+      ry: 31.5,
       title: { zh: '以斯帖晉見君王時的服飾', en: "Queen Esther's Royal Attire" },
       wrong: {
         zh: '左圖以斯帖沒戴王冠，只穿著亮黃色現代連帽雨衣與綠色雨鞋',
@@ -93,10 +93,10 @@ export default {
     },
     {
       id: 'lollipop-scepter',
-      x: 53,
-      y: 46,
-      rx: 7.5,
-      ry: 15,
+      x: 54,
+      y: 48,
+      rx: 8,
+      ry: 17,
       title: { zh: '亞哈隨魯王向以斯帖伸出的信物', en: 'What King Xerxes Extends' },
       wrong: {
         zh: '左圖國王右手拿著一根彩色漩渦狀的巨大彩虹棒棒糖伸向前方',
@@ -144,11 +144,11 @@ export default {
     },
     {
       id: 'pizza-pomegranates',
-      x: 90,
-      y: 71,
-      rx: 9.5,
-      ry: 12.5,
-      title: { zh: '右下角矮桌上的禦膳水果', en: 'Banquet Food Beside Throne' },
+      x: 89.5,
+      y: 69,
+      rx: 10.5,
+      ry: 15.5,
+      title: { zh: '右下角矮桌上的御膳水果', en: 'Banquet Food Beside Throne' },
       wrong: {
         zh: '左圖堆著四盒紅白相間的外送紙盒比薩與一瓶塑膠汽水',
         en: 'Left stacks red cardboard pizza delivery boxes and a plastic soda bottle',

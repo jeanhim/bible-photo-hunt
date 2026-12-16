@@ -25,10 +25,10 @@ export default {
   differences: [
     {
       id: 'sunrainbow-clouds',
-      x: 18,
-      y: 18,
-      rx: 14,
-      ry: 15,
+      x: 19,
+      y: 19,
+      rx: 17,
+      ry: 16,
       title: { zh: '左上方的天色景象', en: 'Sky Above the Waves' },
       wrong: {
         zh: '左圖是萬里晴空、笑臉黃色大太陽與七彩彩虹橋',
@@ -59,10 +59,10 @@ export default {
     },
     {
       id: 'beachumbrella-sail',
-      x: 61,
+      x: 62,
       y: 26,
-      rx: 20,
-      ry: 14,
+      rx: 24,
+      ry: 14.5,
       title: { zh: '船桅上方架設的帆具', en: 'Sail Mounted on the Mast' },
       wrong: {
         zh: '左圖船桅頂上撐開了一把巨大的紅白條紋現代沙灘大陽傘',
@@ -77,9 +77,9 @@ export default {
     {
       id: 'rainumbrella-jesus',
       x: 30,
-      y: 40,
-      rx: 10.5,
-      ry: 12,
+      y: 39.5,
+      rx: 11,
+      ry: 13,
       title: { zh: '耶穌右手舉起的姿勢與物件', en: "What Is in Jesus' Hand" },
       wrong: {
         zh: '左圖耶穌右手撐著一把鮮黃色白點點現代雨傘遮擋在頭上',
@@ -96,7 +96,7 @@ export default {
       x: 65,
       y: 58,
       rx: 15,
-      ry: 13,
+      ry: 12.5,
       title: { zh: '船上門徒們穿戴的裝備', en: "Disciples' Gear on Deck" },
       wrong: {
         zh: '左圖四位門徒套著亮橘色充氣救生衣，額頭上還戴著藍色蛙鏡',
@@ -110,10 +110,10 @@ export default {
     },
     {
       id: 'motorboat-hull',
-      x: 45,
-      y: 78,
-      rx: 18,
-      ry: 9.5,
+      x: 57,
+      y: 76,
+      rx: 36,
+      ry: 12,
       title: { zh: '眾人所乘船隻的船體材質', en: 'Hull of the Boat' },
       wrong: {
         zh: '左圖船身變成光滑亮面紅白相間的現代玻璃纖維遊艇快艇',
@@ -128,9 +128,9 @@ export default {
     {
       id: 'flamingo-waves',
       x: 15,
-      y: 85,
-      rx: 11.5,
-      ry: 11,
+      y: 86,
+      rx: 13.5,
+      ry: 12,
       title: { zh: '左下海面上漂浮的物品', en: 'Objects Floating in Left Waves' },
       wrong: {
         zh: '左圖海浪上漂著亮粉紅色紅鶴充氣泳圈與黃色橡皮小鴨玩具',
@@ -145,9 +145,9 @@ export default {
     {
       id: 'cooler-stern',
       x: 88,
-      y: 57,
-      rx: 8.5,
-      ry: 14.5,
+      y: 57.5,
+      rx: 9,
+      ry: 16.5,
       title: { zh: '船尾平台上擺放的物品', en: 'Items at the Boat Stern' },
       wrong: {
         zh: '左圖船尾擺著紅白塑膠現代冰桶，旁邊插著一支長長現代紡車釣竿',
