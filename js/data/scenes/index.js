@@ -14,12 +14,17 @@ import fieryFurnace from './fiery-furnace.js';
 import danielLionsDen from './daniel-lions-den.js';
 import queenEsther from './queen-esther.js';
 import birthOfJesus from './birth-of-jesus.js';
+import callingFirstDisciples from './calling-first-disciples.js';
 import jesusCalmsStorm from './jesus-calms-storm.js';
 import feeding5000 from './feeding-5000.js';
+import peterWalksOnWater from './peter-walks-on-water.js';
 import zacchaeusSycamore from './zacchaeus-sycamore.js';
 import triumphalEntry from './triumphal-entry.js';
+import jesusWashesDisciplesFeet from './jesus-washes-disciples-feet.js';
+import roadToEmmaus from './road-to-emmaus.js';
 import ascensionOfJesus from './ascension-of-jesus.js';
 import dayOfPentecost from './day-of-pentecost.js';
+import peterHealsLameMan from './peter-heals-lame-man.js';
 import paulSilasPrison from './paul-silas-prison.js';
 
 /**
@@ -45,12 +50,17 @@ export const SCENES = [
   danielLionsDen,
   queenEsther,
   birthOfJesus,
+  callingFirstDisciples,
   jesusCalmsStorm,
   feeding5000,
+  peterWalksOnWater,
   zacchaeusSycamore,
   triumphalEntry,
+  jesusWashesDisciplesFeet,
+  roadToEmmaus,
   ascensionOfJesus,
   dayOfPentecost,
+  peterHealsLameMan,
   paulSilasPrison,
 ];
 
