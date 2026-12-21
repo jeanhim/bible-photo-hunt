@@ -14,7 +14,9 @@ import fieryFurnace from './fiery-furnace.js';
 import danielLionsDen from './daniel-lions-den.js';
 import queenEsther from './queen-esther.js';
 import birthOfJesus from './birth-of-jesus.js';
+import baptismOfJesus from './baptism-of-jesus.js';
 import callingFirstDisciples from './calling-first-disciples.js';
+import weddingAtCana from './wedding-at-cana.js';
 import jesusCalmsStorm from './jesus-calms-storm.js';
 import feeding5000 from './feeding-5000.js';
 import peterWalksOnWater from './peter-walks-on-water.js';
@@ -50,7 +52,9 @@ export const SCENES = [
   danielLionsDen,
   queenEsther,
   birthOfJesus,
+  baptismOfJesus,
   callingFirstDisciples,
+  weddingAtCana,
   jesusCalmsStorm,
   feeding5000,
   peterWalksOnWater,
