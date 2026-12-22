@@ -14,15 +14,20 @@ import fieryFurnace from './fiery-furnace.js';
 import danielLionsDen from './daniel-lions-den.js';
 import queenEsther from './queen-esther.js';
 import birthOfJesus from './birth-of-jesus.js';
+import boyJesusInTemple from './boy-jesus-in-temple.js';
 import baptismOfJesus from './baptism-of-jesus.js';
 import callingFirstDisciples from './calling-first-disciples.js';
 import weddingAtCana from './wedding-at-cana.js';
+import womanAtTheWell from './woman-at-the-well.js';
+import healingTheParalytic from './healing-the-paralytic.js';
 import jesusCalmsStorm from './jesus-calms-storm.js';
 import feeding5000 from './feeding-5000.js';
 import peterWalksOnWater from './peter-walks-on-water.js';
+import jesusBlessesChildren from './jesus-blesses-children.js';
 import zacchaeusSycamore from './zacchaeus-sycamore.js';
 import triumphalEntry from './triumphal-entry.js';
 import jesusWashesDisciplesFeet from './jesus-washes-disciples-feet.js';
+import resurrectionEmptyTomb from './resurrection-empty-tomb.js';
 import roadToEmmaus from './road-to-emmaus.js';
 import ascensionOfJesus from './ascension-of-jesus.js';
 import dayOfPentecost from './day-of-pentecost.js';
@@ -52,15 +57,20 @@ export const SCENES = [
   danielLionsDen,
   queenEsther,
   birthOfJesus,
+  boyJesusInTemple,
   baptismOfJesus,
   callingFirstDisciples,
   weddingAtCana,
+  womanAtTheWell,
+  healingTheParalytic,
   jesusCalmsStorm,
   feeding5000,
   peterWalksOnWater,
+  jesusBlessesChildren,
   zacchaeusSycamore,
   triumphalEntry,
   jesusWashesDisciplesFeet,
+  resurrectionEmptyTomb,
   roadToEmmaus,
   ascensionOfJesus,
   dayOfPentecost,
