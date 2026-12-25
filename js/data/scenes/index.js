@@ -1,11 +1,15 @@
+import gardenOfEden from './garden-of-eden.js';
 import noahsArk from './noahs-ark.js';
 import abrahamStarsCovenant from './abraham-stars-covenant.js';
 import jacobsLadder from './jacobs-ladder.js';
 import josephColorfulCoat from './joseph-colorful-coat.js';
+import babyMosesNile from './baby-moses-nile.js';
 import burningBush from './burning-bush.js';
 import crossingRedSea from './crossing-red-sea.js';
 import fallOfJericho from './fall-of-jericho.js';
 import gideon300 from './gideon-300.js';
+import ruthGleaningFields from './ruth-gleaning-fields.js';
+import samuelHearsGod from './samuel-hears-god.js';
 import davidAndGoliath from './david-and-goliath.js';
 import solomonBuildsTemple from './solomon-builds-temple.js';
 import elijahMountCarmel from './elijah-mount-carmel.js';
@@ -13,6 +17,7 @@ import jonahGreatFish from './jonah-great-fish.js';
 import fieryFurnace from './fiery-furnace.js';
 import danielLionsDen from './daniel-lions-den.js';
 import queenEsther from './queen-esther.js';
+import nehemiahRebuildsWall from './nehemiah-rebuilds-wall.js';
 import birthOfJesus from './birth-of-jesus.js';
 import boyJesusInTemple from './boy-jesus-in-temple.js';
 import baptismOfJesus from './baptism-of-jesus.js';
@@ -41,14 +46,18 @@ import paulSilasPrison from './paul-silas-prison.js';
  * 2. Import it above and append it to the `SCENES` array below.
  */
 export const SCENES = [
+  gardenOfEden,
   noahsArk,
   abrahamStarsCovenant,
   jacobsLadder,
   josephColorfulCoat,
+  babyMosesNile,
   burningBush,
   crossingRedSea,
   fallOfJericho,
   gideon300,
+  ruthGleaningFields,
+  samuelHearsGod,
   davidAndGoliath,
   solomonBuildsTemple,
   elijahMountCarmel,
@@ -56,6 +65,7 @@ export const SCENES = [
   fieryFurnace,
   danielLionsDen,
   queenEsther,
+  nehemiahRebuildsWall,
   birthOfJesus,
   boyJesusInTemple,
   baptismOfJesus,
