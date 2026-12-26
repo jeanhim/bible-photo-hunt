@@ -1,8 +1,13 @@
 import gardenOfEden from './garden-of-eden.js';
 import noahsArk from './noahs-ark.js';
+import towerOfBabel from './tower-of-babel.js';
 import abrahamStarsCovenant from './abraham-stars-covenant.js';
+import abrahamThreeVisitors from './abraham-three-visitors.js';
+import rebekahAtTheWell from './rebekah-at-the-well.js';
 import jacobsLadder from './jacobs-ladder.js';
 import josephColorfulCoat from './joseph-colorful-coat.js';
+import josephGovernorEgypt from './joseph-governor-egypt.js';
+import jobRestored from './job-restored.js';
 import babyMosesNile from './baby-moses-nile.js';
 import burningBush from './burning-bush.js';
 import crossingRedSea from './crossing-red-sea.js';
@@ -48,9 +53,14 @@ import paulSilasPrison from './paul-silas-prison.js';
 export const SCENES = [
   gardenOfEden,
   noahsArk,
+  towerOfBabel,
   abrahamStarsCovenant,
+  abrahamThreeVisitors,
+  rebekahAtTheWell,
   jacobsLadder,
   josephColorfulCoat,
+  josephGovernorEgypt,
+  jobRestored,
   babyMosesNile,
   burningBush,
   crossingRedSea,
